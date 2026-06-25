@@ -1,0 +1,50 @@
+# SpendSmart Backend Configuration File
+
+# ═══════════════════════════════════════════════════════════════
+# DATABASE CONFIGURATION
+# ═══════════════════════════════════════════════════════════════
+
+# Option 1: LOCAL MONGODB (Default - make sure MongoDB is running)
+MONGODB_URI=mongodb://localhost:27017/spendsmart
+
+# Option 2: MONGODB ATLAS (Cloud - Free tier available)
+# First create account at https://www.mongodb.com/cloud/atlas
+# Then replace with your connection string:
+# MONGODB_URI=mongodb+srv://username:password@cluster0.xxxxx.mongodb.net/spendsmart?retryWrites=true&w=majority
+
+# ═══════════════════════════════════════════════════════════════
+# SERVER CONFIGURATION
+# ═══════════════════════════════════════════════════════════════
+
+# Port to run server on
+PORT=5000
+
+# Server environment
+NODE_ENV=development
+
+# ═══════════════════════════════════════════════════════════════
+# SECURITY CONFIGURATION
+# ═══════════════════════════════════════════════════════════════
+
+# JWT Secret Key (For token signing)
+# IMPORTANT: Change this to a random string in production!
+# Generate random: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+JWT_SECRET=your-super-secret-key-change-this-in-production-12345!@#$%^&*
+
+# ═══════════════════════════════════════════════════════════════
+# OPTIONAL FEATURES
+# ═══════════════════════════════════════════════════════════════
+
+# AI Features (Optional - for Anthropic Claude integration)
+# Get your API key from https://console.anthropic.com
+# ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# ═══════════════════════════════════════════════════════════════
+# NOTES
+# ═══════════════════════════════════════════════════════════════
+
+# 1. Make sure this file is in your project root directory
+# 2. Never commit .env to git - add to .gitignore
+# 3. Update values before deploying to production
+# 4. Keep JWT_SECRET secret and change it regularly
+# 5. For MongoDB Atlas: Allow IP 0.0.0.0/0 in network access
